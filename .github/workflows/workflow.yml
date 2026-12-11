@@ -25,6 +25,7 @@ jobs:
       run: |
         set -xo pipefail
         rm -rf _site/*
+        use 'node24'
         gem install bundler -v 2.6.0
         bundle install
         bundle exec jekyll build
